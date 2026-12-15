@@ -1,6 +1,7 @@
 """Checks review.txt before it is published. Usage: python3 check.py [the review before it]"""
 import datetime, re, sys
 KEYS = ["inflation", "lira", "trust", "politics", "economy", "eu", "law", "security"]
+FACTS = {"rate": 10, "inflation": 8}   # the official figures, and how far each may move between 2 reviews
 def read(path):
     t = open(path, encoding="utf-8").read(); lines = t.split("\n"); bad = []; s = {}
     if len(t) > 20000: bad.append("the file is too long")
@@ -12,6 +13,9 @@ def read(path):
     if not 20 <= len(summary) <= 400: bad.append(f"the summary has {len(summary)} characters, 20 to 400 are allowed")
     for l in lines:
         c = [x.strip() for x in l.split("|")]
+        if c[0] == "fact":
+            if len(c) != 3 or c[1] not in FACTS or not re.fullmatch(r"\d{1,3}(\.\d{1,2})?", c[2]) or not 1 <= float(c[2]) <= 150: bad.append("a fact line must look like: fact | rate | 36"); continue
+            s["fact " + c[1]] = float(c[2]); continue
         if c[0] not in KEYS: continue
         if len(c) != 5: bad.append(f"{c[0]}: 5 parts are needed, with no | inside the text"); continue
         if not all(re.fullmatch(r"[+-]?\d{1,3}", x) and abs(int(x)) <= 100 for x in c[1:3]): bad.append(f"{c[0]}: scores must be whole numbers from -100 to 100"); continue
@@ -25,6 +29,8 @@ if when and when > datetime.datetime.now(datetime.timezone.utc) + datetime.timed
 if len(sys.argv) > 1:
     w0, old, _ = read(sys.argv[1])
     if when and w0 and when <= w0: bad.append("the time must be later than in the review before")
+    for f, most in FACTS.items():
+        if "fact " + f in s and "fact " + f in old and abs(s["fact " + f] - old["fact " + f]) > most: bad.append(f"{f}: {old['fact ' + f]} to {s['fact ' + f]} is more than {most} points")
     for k in KEYS:
         if k in s and k in old:
             for i, name in enumerate(["stocks", "lira"]):
