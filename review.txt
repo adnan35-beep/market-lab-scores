@@ -1,11 +1,11 @@
 market-lab-review 1
-at 2026-12-15T20:19:31Z
-summary The US central bank raised rates on 9 December and signals more, which makes dollar funding dearer for Türkiye. S&P sees a negative trend in Turkish company ratings, and a suspended broker missed another payment. Talks on F-35 jets improved. EU ambassadors discuss "Made in Europe" on 16 December, so that score waits.
-inflation | -10 | 30 | No new Turkish inflation figure since 3 December. The policy rate stays at 36%. | https://think.ing.com/snaps/turkish-cpi-delivered-encouraging-signals-in-november/
-lira | -30 | -50 | The Fed raised its rate to 4.00-4.25% and most officials see more rises in 2027. Dearer dollars add to the pressure on reserves. | https://www.ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting
-trust | -45 | -30 | S&P has 31% of the 16 Turkish firms it rates on negative outlook. The suspended broker Alnus failed to pay a 631 million lira note. | https://www.bloomberght.com/s-p-den-turk-sirketleri-icin-kredi-notu-uyarisi-3797731
-politics | -30 | -35 | No new decision on an early election. | 
-economy | -30 | -25 | Building output saw its fastest fall in four years, services output slipped and factory jobs are down on the year. | https://www.bloomberght.com/insaat-uretiminde-dort-yilin-en-hizli-dususu-3797730
+at 2026-12-15T20:25:50Z
+summary Trump says Türkiye has made a deal to give up its Russian S-400 missiles, which could open the way to F-35 jets. Türkiye has not confirmed it and Indonesia denies a plan to buy them, so the security score rises only a little. Stocks closed almost flat. EU ambassadors discuss "Made in Europe" on 16 December.
+inflation | -10 | 30 | No new Turkish inflation figure since 3 December, so the score stays. The policy rate is still 36%. | 
+lira | -30 | -50 | No new decision since the Fed raised its rate. Central bank reserves rose in the week to 4 December, but without swaps the net figure is only just above zero. | https://www.bloomberght.com/tcmb-rezervleri-3797311
+trust | -45 | -30 | The missed payment by the broker Alnus and the S&P warning on company ratings are in this score already. The BIST 100 closed 0.08% higher on 15 December. | https://www.bloomberght.com/piyasa-ozeti-15-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797784
+politics | -30 | -35 | We found no new decision on an early election or in the main court cases today, so the score stays. | 
+economy | -30 | -25 | No new figures since the weak building, services and factory job data, which are in this score already. | 
 eu | -50 | -25 | The committee vote of 14 December is in this score already. EU ambassadors discuss their position on 16 December. | https://www.turkishminute.com/2026/12/15/eu-lawmakers-leave-turkey-out-of-proposed-made-in-europe-auto-incentives/
-law | -60 | -40 | No change in the rankings. Press freedom rank 163 of 180. | https://rsf.org/en/country-t%C3%BCrkiye
-security | 15 | 10 | Trump said at the G20 that F-35 and F-16 jets for Türkiye are ready. The dispute over the S-400 system is still open. | 
+law | -60 | -40 | No change in the rankings. Press freedom rank 163 of 180. | 
+security | 18 | 12 | Trump says Türkiye made a deal to give up its S-400 system, a condition for F-35 jets. Türkiye has not confirmed it, Indonesia denies a plan to buy it, and US legal limits remain. | https://cyprus-mail.com/2026/12/15/trump-says-turkey-deal-clears-way-for-possible-f-35-sales
