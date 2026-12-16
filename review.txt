@@ -1,11 +1,12 @@
 market-lab-review 1
-at 2026-12-15T20:25:50Z
-summary Trump says Türkiye has made a deal to give up its Russian S-400 missiles, which could open the way to F-35 jets. Türkiye has not confirmed it and Indonesia denies a plan to buy them, so the security score rises only a little. Stocks closed almost flat. EU ambassadors discuss "Made in Europe" on 16 December.
-inflation | -10 | 30 | No new Turkish inflation figure since 3 December, so the score stays. The policy rate is still 36%. | 
-lira | -30 | -50 | No new decision since the Fed raised its rate. Central bank reserves rose in the week to 4 December, but without swaps the net figure is only just above zero. | https://www.bloomberght.com/tcmb-rezervleri-3797311
-trust | -45 | -30 | The missed payment by the broker Alnus and the S&P warning on company ratings are in this score already. The BIST 100 closed 0.08% higher on 15 December. | https://www.bloomberght.com/piyasa-ozeti-15-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797784
+at 2026-12-16T18:20:22Z
+summary The BIST 100 fell 1.73% on 16 December, its biggest daily fall since 7 December, with no clear single cause in the reports. EU states delayed their talks on "Made in Europe" by a day. The US State Department reports progress with Türkiye on F-35 jets, but legal limits remain. No score moves today.
+inflation | -10 | 30 | We found no new inflation figure and no new rate decision since the last review, so the score stays. The policy rate is still 36%. | 
+lira | -30 | -50 | The dollar was almost unchanged at about 51.28 lira. We found no new reserve figure or central bank decision, so the score stays. | https://www.bloomberght.com/piyasa-ozeti-16-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797939
+trust | -45 | -30 | The BIST 100 fell 1.73%, but 1 day does not change the picture. The government says about 200 billion lira was paid to investors in closed funds, while the process is not finished. The score stays. | https://paratic.com/fon-tasfiyesinde-200-milyar-tl-odeme-yapildi-surec-bitti-mi/
 politics | -30 | -35 | We found no new decision on an early election or in the main court cases today, so the score stays. | 
-economy | -30 | -25 | No new figures since the weak building, services and factory job data, which are in this score already. | 
-eu | -50 | -25 | The committee vote of 14 December is in this score already. EU ambassadors discuss their position on 16 December. | https://www.turkishminute.com/2026/12/15/eu-lawmakers-leave-turkey-out-of-proposed-made-in-europe-auto-incentives/
-law | -60 | -40 | No change in the rankings. Press freedom rank 163 of 180. | 
-security | 18 | 12 | Trump says Türkiye made a deal to give up its S-400 system, a condition for F-35 jets. Türkiye has not confirmed it, Indonesia denies a plan to buy it, and US legal limits remain. | https://cyprus-mail.com/2026/12/15/trump-says-turkey-deal-clears-way-for-possible-f-35-sales
+economy | -30 | -25 | We found no new official figures on output, jobs or trade today, so the score stays. | 
+eu | -50 | -25 | EU states moved their talks on a common position from 16 to 17 December, reportedly because they disagree. Nothing is decided for Türkiye yet, so the score stays. | https://www.yenicaggazetesi.com/made-in-eu-duzenlemesinde-turkiye-kapsam-disi-kaldi-uye-ulkelerin-uzlasi-toplantisi-ertelendi-1098654h.htm
+law | -60 | -40 | We found no change in the rankings on press freedom or rule of law, so the score stays. | 
+security | 18 | 12 | The US State Department speaks of important progress with Türkiye on F-35 jets, but says US law must be met first. This fits the news already in the score, so it stays. | https://www.karar.com/dunya-haberleri/abd-disislerinden-turkiyeye-f-35-mesaji-yasal-engeller-suruyor-2090721
+fact | rate | 36
