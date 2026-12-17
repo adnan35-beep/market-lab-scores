@@ -10,3 +10,4 @@ eu | -50 | -25 | EU states moved their talks on a common position from 16 to 17 
 law | -60 | -40 | We found no change in the rankings on press freedom or rule of law, so the score stays. | 
 security | 18 | 12 | The US State Department speaks of important progress with Türkiye on F-35 jets, but says US law must be met first. This fits the news already in the score, so it stays. | https://www.karar.com/dunya-haberleri/abd-disislerinden-turkiyeye-f-35-mesaji-yasal-engeller-suruyor-2090721
 fact | rate | 36
+fact | inflation | 30.08
