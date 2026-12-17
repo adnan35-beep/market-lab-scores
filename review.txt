@@ -1,13 +1,13 @@
 market-lab-review 1
-at 2026-12-16T18:20:22Z
-summary The BIST 100 fell 1.73% on 16 December, its biggest daily fall since 7 December, with no clear single cause in the reports. EU states delayed their talks on "Made in Europe" by a day. The US State Department reports progress with Türkiye on F-35 jets, but legal limits remain. No score moves today.
-inflation | -10 | 30 | We found no new inflation figure and no new rate decision since the last review, so the score stays. The policy rate is still 36%. | 
-lira | -30 | -50 | The dollar was almost unchanged at about 51.28 lira. We found no new reserve figure or central bank decision, so the score stays. | https://www.bloomberght.com/piyasa-ozeti-16-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797939
-trust | -45 | -30 | The BIST 100 fell 1.73%, but 1 day does not change the picture. The government says about 200 billion lira was paid to investors in closed funds, while the process is not finished. The score stays. | https://paratic.com/fon-tasfiyesinde-200-milyar-tl-odeme-yapildi-surec-bitti-mi/
-politics | -30 | -35 | We found no new decision on an early election or in the main court cases today, so the score stays. | 
-economy | -30 | -25 | We found no new official figures on output, jobs or trade today, so the score stays. | 
-eu | -50 | -25 | EU states moved their talks on a common position from 16 to 17 December, reportedly because they disagree. Nothing is decided for Türkiye yet, so the score stays. | https://www.yenicaggazetesi.com/made-in-eu-duzenlemesinde-turkiye-kapsam-disi-kaldi-uye-ulkelerin-uzlasi-toplantisi-ertelendi-1098654h.htm
+at 2026-12-17T18:18:52Z
+summary The BIST 100 rose 1.72% on 17 December and won back most of the fall of the day before. The central bank's reserves grew for a second week, which helps the lira score a little. The European Parliament backed "Made in Europe" talks on a text that leaves Türkiye out of the car rules, so the EU score for stocks falls a little.
+inflation | -10 | 30 | We found no new inflation figure and no new rate decision, so the score stays. The policy rate is still 36%. Brent oil near 89 dollars is a risk to watch. | https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129
+lira | -28 | -46 | Central bank reserves rose by about 4 billion to 144.3 billion dollars in the week to 11 December. Without swaps, net reserves rose from about 0.3 to 3.1 billion dollars. That is better, but still a thin cushion. | https://www.tgrthaber.com/ekonomi/merkez-bankasi-rezervleri-1443-milyar-dolara-cikti-bir-ay-onceki-seviye-asildi-3377745
+trust | -45 | -30 | The BIST 100 rose 1.72% to 10,891, but 1 day does not change the picture. We found no new decision on the closed funds, MSCI or credit ratings, so the score stays. | https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129
+politics | -30 | -35 | We found no new decision on an early election or in the main court cases since the last review, so the score stays. | 
+economy | -30 | -25 | We found no new official figures on output, jobs or trade today. The European Central Bank reportedly raised its rate to 2.75%, which can slow demand in Europe, but this alone does not move the score. | https://bsfinans.com/borsa-istanbul-aksam-baskisi-17-aralik-2026/
+eu | -53 | -25 | The European Parliament voted 318 to 185 to start talks on "Made in Europe". Its text leaves Türkiye out of the car rules. EU states still need their own position and nothing is final, so the move is small. | https://www.turkiyetoday.com/business/eu-lawmakers-clear-way-for-made-in-europe-talks-as-turkiye-remains-excluded-3234731
 law | -60 | -40 | We found no change in the rankings on press freedom or rule of law, so the score stays. | 
-security | 18 | 12 | The US State Department speaks of important progress with Türkiye on F-35 jets, but says US law must be met first. This fits the news already in the score, so it stays. | https://www.karar.com/dunya-haberleri/abd-disislerinden-turkiyeye-f-35-mesaji-yasal-engeller-suruyor-2090721
+security | 18 | 12 | The defence ministry says the end of US sanctions and the F-35 purchase can move forward together once the S-400 transfer is complete. There is no date yet, so the score stays. | https://www.turkiyetoday.com/nation/caatsa-f-35-hurdles-to-be-tackled-once-s-400-handover-ends-turkiye-3234718
 fact | rate | 36
 fact | inflation | 30.08
