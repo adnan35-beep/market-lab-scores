@@ -1,13 +1,13 @@
 market-lab-review 1
-at 2026-12-18T18:17:45Z
-summary The BIST 100 rose 1.09% on 18 December to about 11,010 and ended the week 2.17% higher. EU states again failed to agree on "Made in Europe" and Ankara warned of possible answers, but nothing is decided. No score moved today.
-inflation | -10 | 30 | No new inflation figure or rate decision today, so the score stays. The policy rate is still 36%. Brent oil rose above 90 dollars, a risk to watch. | https://www.bloomberght.com/piyasalarda-gunun-ozeti-18-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798271
-lira | -28 | -46 | The dollar was near 51.42 lira, a small move. No new reserve figures since the last review, so the score stays. |
-trust | -45 | -30 | The BIST 100 rose 1.09% to 11,010 and gained 2.17% this week. More missed bond payments by small firms were reported, as in recent weeks. No news on MSCI, the funds or ratings, so the score stays. |
+at 2026-12-21T18:17:45Z
+summary The BIST 100 rose 0.80% on 21 December to 11,098, led by banks. The dollar was near 51.44 lira and Brent oil was near 88 to 91 dollars. No new rate decision, rating, MSCI step or court ruling came, so no score moved today.
+inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36%. Brent oil eased slightly but stays near 90 dollars. |
+lira | -28 | -46 | The dollar was near 51.44 lira, a small move. The latest reserve figures, for the week to 11 December, were already counted, so the score stays. |
+trust | -45 | -30 | The BIST 100 rose 0.80% to 11,098 and banks gained 2.35%. No news on MSCI, the funds or ratings, so the score stays. |
 politics | -30 | -35 | No new decision on an early election. The Istanbul municipality trial resumes on 4 January. Nothing new changes the risk picture, so the score stays. |
-economy | -30 | -25 | No new official figures on output, jobs or trade today, so the score stays. |
-eu | -53 | -25 | EU states failed a third time to agree on "Made in Europe". Ankara warned it may answer with its own measures, but nothing is decided on either side, so the score stays. | https://www.turkiyetoday.com/region/eu-talks-on-made-in-europe-rules-collapse-again-amid-divisions-over-autos-3234797
+economy | -30 | -25 | Central government foreign debt was 130.2 billion dollars in November, close to before. No new figures on output, jobs or trade, so the score stays. |
+eu | -53 | -25 | No new step on "Made in Europe" or the customs union since the EU states failed to agree, so the score stays. |
 law | -60 | -40 | No change in the rankings on press freedom or rule of law, so the score stays. |
-security | 18 | 12 | No new official step on the F-35 or US sanctions today, so the score stays. |
+security | 18 | 12 | No new official step on the F-35 or US sanctions since the last review, so the score stays. |
 fact | rate | 36
 fact | inflation | 30.08
