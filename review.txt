@@ -1,12 +1,12 @@
 market-lab-review 1
-at 2026-12-22T18:19:08Z
-summary The BIST 100 fell 1.52% on 22 December to 10,929.59, with all sector indices lower and holdings down 2.52%. The dollar was near 51.47 lira and Brent oil near 93 dollars. No new rate decision, rating, MSCI step or court ruling came, so no score moved today.
-inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36%. Brent oil was near 93 dollars, inside its recent range. |
-lira | -28 | -46 | The dollar was near 51.47 lira, almost unchanged. No new weekly reserve figures since the last review, so the score stays. |
-trust | -45 | -30 | The BIST 100 fell 1.52% to 10,929.59 and banks lost 1.25%, with no clear trigger reported. No news on MSCI, the funds or ratings, so the score stays. |
+at 2026-12-23T18:19:09Z
+summary No new rate decision, inflation figure, rating action, MSCI step or court ruling was found since the last review. Fitch's 21 December note on easing before the 2028 vote was already known. So no score moved today.
+inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36%. |
+lira | -28 | -46 | The lira stays near its record low against the dollar. No new weekly reserve figures since the last review, so the score stays. |
+trust | -45 | -30 | No news on MSCI, the funds or ratings was found today. Fitch, Moody's and S&P ratings stay stable, so the score stays. |
 politics | -30 | -35 | No new decision on an early election. The Istanbul municipality trial resumes on 4 January. Nothing new changes the risk picture, so the score stays. |
-economy | -30 | -25 | The central bank reported the October net foreign currency deficit of firms at 208.1 billion dollars, slightly smaller than before. A small change, so the score stays. |
-eu | -53 | -25 | The finance minister again criticised the EU plan for "Made in Europe" rules, but no new EU decision came, so the score stays. |
+economy | -30 | -25 | No new figures on output, exports or deficits since the last review, so the score stays. |
+eu | -53 | -25 | No new EU decision on "Made in Europe" rules or the customs union, so the score stays. |
 law | -60 | -40 | No change in the rankings on press freedom or rule of law, so the score stays. |
 security | 18 | 12 | No new official step on the F-35 or US sanctions since the last review, so the score stays. |
 fact | rate | 36
