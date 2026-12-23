@@ -1,0 +1,30 @@
+name: Market sheet
+# Before each weekday review, and on demand. Puts sheet.txt on the branch "sheet", which only ever holds the newest one.
+on:
+  schedule:
+    - cron: '47 17 * * 1-5'
+    - cron: '7 18 * * 1-5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [sheet.py, .github/workflows/sheet.yml]
+permissions:
+  contents: write
+concurrency:
+  group: sheet
+  cancel-in-progress: true
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 sheet.py sheet.txt
+      - name: Publish
+        run: |
+          mkdir out && cp sheet.txt out/ && cd out && git init -q -b sheet && git add sheet.txt
+          git -c user.name=sheet -c user.email=sheet@users.noreply.github.com commit -q -m "Market sheet"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sheet
