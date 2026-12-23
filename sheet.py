@@ -12,10 +12,11 @@ BASE = {"BTC": 54, "XAU": 53, "CL": 54, "NAS100": 57, "SPX500": 57}   # how ofte
 FEEDS = [("Dow Jones", "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"), ("Dow Jones", "https://feeds.content.dowjones.io/public/rss/mw_topstories"), ("Dow Jones", "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"),
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"), ("CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html"), ("CNBC", "https://www.cnbc.com/id/15839069/device/rss/rss.html"), ("CNBC", "https://www.cnbc.com/id/19854910/device/rss/rss.html"),
     ("BBC", "https://feeds.bbci.co.uk/news/business/rss.xml"), ("Guardian", "https://www.theguardian.com/business/rss"), ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"), ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml"),
-    ("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"), ("FXStreet", "https://www.fxstreet.com/rss/news"), ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"), ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"), ("ECB", "https://www.ecb.europa.eu/rss/press.html"),
+    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"), ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"), ("ECB", "https://www.ecb.europa.eu/rss/press.html"),
     ("OilPrice", "https://oilprice.com/rss/main"), ("CoinDesk", "https://www.coindesk.com/arc/outboundfeeds/rss/"), ("Cointelegraph", "https://cointelegraph.com/rss"), ("The Block", "https://www.theblock.co/rss.xml"), ("Decrypt", "https://decrypt.co/feed")]
 ABOUT = [r"bitcoin|btc", r"ether|ethereum|eth", r"solana", r"xrp|ripple", r"bnb|binance coin", r"dogecoin|doge", r"gold|bullion", r"silver", r"oil|crude|opec\+?|petrol|brent|wti|hormuz|barrels?", r"nasdaq|tech stocks|technology stocks|chip stocks|chips?|chipmakers?|ai stocks|magnificent", r"s ?& ?p 500|wall street|u\.?s\.? stocks|stocks|stock futures|dow|stock market", r"nvidia"]
-MACRO = re.compile(r"\b(?:fed|federal reserve|fomc|powell|ecb|central banks?|interest rates?|rate (?:cut|hike|decision)s?|inflation|cpi|pce|payrolls?|jobless|jobs report|unemployment|gdp|recession|tariffs?|treasur(?:y|ies)|bond yields?|yields?|dollar|sanctions?|war|ceasefire|strikes?|missiles?|iran|israel|russia|ukraine|taiwan|china|shutdown|debt ceiling|crypto|stablecoins?|sec|etfs?)\b", re.I)
+MACRO = re.compile(r"\b(?:fed|federal reserve|fomc|powell|ecb|central banks?|interest rates?|rate (?:cut|hike|decision)s?|inflation|cpi|pce|payrolls?|jobless|jobs report|unemployment|gdp|recession|tariffs?|treasur(?:y|ies)|bond yields?|yields?|dollar|sanctions?|war|ceasefire|missiles?|iran|israel|russia|ukraine|taiwan|china|shutdown|debt ceiling|crypto|stablecoins?|sec|etfs?)\b", re.I)
+NOISE = re.compile(r"^opinion\b|jim cramer|horoscope|recipe|podcast|quiz|gift", re.I)
 EMPTY = set("after about with from that this have will says said over into than more amid their what when your could would here week year today news market markets stock stocks price prices live updates".split())
 NOW = time.time()
 
@@ -166,7 +167,7 @@ def main():
         x = f"  funding that longs pay: now {pct(m['fund'] * 24 / every * 365)} a year, last 7 days {pct(sum(paid) * 365 / 7)} a year" if paid else ""
         st = m["stat"]
         try:
-            if len(st) > 1: x += (". " if x else "  ") + f"Open interest {pct(float(st[-1]['open_interest_usd']) / float(st[0]['open_interest_usd']) - 1, 0)} in {len(st) - 1} days. Liquidated today and yesterday: longs ${sum(float(q.get('long_liq_usd') or 0) for q in st[-2:]) / 1e6:.1f}M, shorts ${sum(float(q.get('short_liq_usd') or 0) for q in st[-2:]) / 1e6:.1f}M. Accounts long to short {float(st[-1].get('lsr_account') or 0):.2f}"
+            if len(st) > 1: x += (". " if x else "  ") + f"Open interest {pct(float(st[-1]['open_interest_usd']) / float(st[0]['open_interest_usd']) - 1, 0)} in {len(st) - 1} days. Accounts long to short {float(st[-1].get('lsr_account') or 0):.2f}"
         except Exception: pass
         if x: o.append(x)
     if bad: o += ["", "No data this time: " + "; ".join(bad)]
@@ -179,7 +180,7 @@ def main():
             q = [x for x in side if x[1] == c]
             if q: o.append(f"  {c}: right {sum((x[4] > 0) == (x[2] > 50) for x in q)} of {len(q)}")
         o.append("  newest: " + "; ".join(f"{when(q[0])[:10]} {q[1]} {q[2]:.0f}% in {q[3]} d: {pct(q[4])}" for q in done[:15]))
-    l, gone = stories(); g = [x for x in grouped(l) if any(tags(z["title"]) or MACRO.search(z["title"]) for z in x)]
+    l, gone = stories(); g = [x for x in grouped([z for z in l if not NOISE.search(z["title"])]) if any(tags(z["title"]) or MACRO.search(z["title"]) for z in x)]
     def rank(x): return (len({z["from"] for z in x}), max(z["at"] for z in x))
     g.sort(key=rank, reverse=True); o += ["", f"== HEADLINES of the last 48 hours: {len(l)} read, {len(g)} stories on these markets. How many publishers carry a story | first seen | headline | publishers | address | what the markets did since the first report"]
     for x in g[:45]:
