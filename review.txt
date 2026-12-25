@@ -1,13 +1,13 @@
 market-lab-review 1
-at 2026-12-24T18:25:21Z
-summary No new rate decision, inflation figure, rating action, MSCI step or court ruling was found since the last review. Weekly reserve data were mixed and a report that Turkiye began moving its S-400s out is not yet confirmed by a second source. So no score moved today.
+at 2026-12-25T18:19:45Z
+summary Borsa Istanbul closed slightly lower and the lira stayed near 51.6 per dollar on a quiet holiday day for world markets. No new rate decision, inflation figure, rating action, MSCI step, court ruling or EU decision was found since the last review, so no score moved today.
 inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36%. |
-lira | -28 | -46 | The lira stays near 51.5 per dollar. Weekly reserves were mixed, with gross reserves a little lower and net reserves without swaps a little higher, so the score stays. |
+lira | -28 | -46 | The lira stays near 51.6 per dollar. The latest weekly reserve data were already in the last review, so the score stays. |
 trust | -45 | -30 | No news on MSCI, the funds or ratings was found today. Fitch, Moody's and S&P ratings stay stable, so the score stays. |
 politics | -30 | -35 | No new decision on an early election. The Istanbul municipality trial resumes on 4 January. Nothing new changes the risk picture, so the score stays. |
-economy | -30 | -25 | No new figures on output, exports or deficits since the last review, so the score stays. |
-eu | -53 | -25 | No new EU decision on "Made in Europe" rules or the customs union, so the score stays. |
+economy | -30 | -25 | Foreign visitors fell 3.5% a year in November, a small known trend. No new figures on output, exports or deficits, so the score stays. |
+eu | -53 | -25 | No new EU decision on "Made in Europe" rules or the customs union. Earlier warnings of Turkish retaliation are already in the score, so it stays. |
 law | -60 | -40 | No change in the rankings on press freedom or rule of law, so the score stays. |
-security | 18 | 12 | One outlet reports that the S-400 transfer has begun, which the ministry named as the step before F-35 and sanctions talks. It is not yet confirmed by a second source, so the score stays. |
+security | 18 | 12 | The report that the S-400 transfer has begun is still not confirmed by a second source. The ministry says sanctions and F-35 talks can follow it, so the score stays. |
 fact | rate | 36
 fact | inflation | 30.08
