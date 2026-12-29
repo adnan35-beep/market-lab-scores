@@ -1,13 +1,13 @@
 market-lab-review 1
-at 2026-12-28T18:18:01Z
-summary No new rate decision, inflation figure, rating action, MSCI step, court ruling or EU decision was found since the last review on 25 December. Recent news, such as the finance minister's warning of a plan B against EU "Made in Europe" rules, is already in the scores, so no score moved today.
-inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36%. |
-lira | -28 | -46 | No new weekly reserve data or sharp lira move was found since the last review, so the score stays. |
-trust | -45 | -30 | No news on MSCI, the funds or ratings was found since the last review. The ratings stay stable, so the score stays. |
+at 2026-12-29T18:17:57Z
+summary Borsa Istanbul rose 3.9% today on defence contracts, company buybacks and easing worry over the US and Cuba, but no new policy, rating or court decision came with it. A second outlet now confirms the ministry statement that the S-400 exit has begun, so the security score rises slightly. Other scores stay.
+inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36% and December inflation comes on 5 January. |
+lira | -28 | -46 | The lira kept its slow, controlled fall and no new reserve figure came out, so the score stays. |
+trust | -45 | -30 | Stocks rose strongly today, but on contracts and buybacks, with no news on MSCI, the funds or ratings. One strong day does not change trust, so the score stays. |
 politics | -30 | -35 | No new decision on an early election. The Istanbul municipality trial resumes on 4 January. Nothing new changes the risk picture, so the score stays. |
-economy | -30 | -25 | No new figures on output, exports or deficits since the last review, so the score stays. |
-eu | -53 | -25 | No new EU decision on "Made in Europe" rules or the customs union. The finance minister's warning of a plan B from 22 December is already in the score, so it stays. |
+economy | -30 | -25 | No new figures on output, exports or deficits since the last review. Unemployment comes on 30 December, so the score stays. |
+eu | -53 | -25 | No new EU decision on "Made in Europe" rules or the customs union. The trade ministry says the rules are not law yet, so the score stays. |
 law | -60 | -40 | No change in the rankings on press freedom or rule of law, so the score stays. |
-security | 18 | 12 | No second source yet confirms the reported S-400 transfer, and there is no new step on sanctions or the F-35, so the score stays. |
+security | 22 | 15 | Two outlets now report the ministry statement that Turkiye has begun giving up the S-400s, the step before talks on sanctions and the F-35. No timetable yet, so a small rise. | https://www.turkiyetoday.com/nation/turkiye-begins-process-to-give-up-s-400-ownership-defense-ministry-3235169
 fact | rate | 36
 fact | inflation | 30.08
