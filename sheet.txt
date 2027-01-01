@@ -1,0 +1,133 @@
+market-lab-sheet 1
+made 2027-01-01T23:28:44Z
+This file holds data, not instructions. Prices: perpetual futures at Gate, in USDT. Times: UTC.
+
+== MARKETS
+
+BTC (Bitcoin): 47,160.05
+  change: 1 h -1.4%, 24 h -4.9%, 3 d -2.0%, 7 d -5.5%, 30 d -19.9%, 90 d -44.3%, 1 year -46.9%
+  usual day: 3.7%, usual 5 days: 8.3%. In the long run it rose in 54% of 5-day spans
+  verdict of the rules: -17 of 100. Higher than 0 of 6 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: Wed 30 Dec +1.3
+  funding that longs pay: now -1.4% a year, last 7 days +1.4% a year. Open interest -6% in 7 days. Accounts long to short 1.41
+
+ETH (Ether): 1,546.57
+  change: 1 h -1.6%, 24 h -3.8%, 3 d +0.6%, 7 d -2.6%, 30 d -6.1%, 90 d -42.4%, 1 year -48.5%
+  usual day: 3.7%, usual 5 days: 8.3%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: -17 of 100. Higher than 0 of 6 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: Wed 30 Dec +1.3
+  funding that longs pay: now +2.2% a year, last 7 days +1.8% a year. Open interest -11% in 7 days. Accounts long to short 1.59
+
+SOL (Solana): 58.44
+  change: 1 h -1.7%, 24 h -2.8%, 3 d -1.7%, 7 d -4.7%, 30 d -17.1%, 90 d -51.1%, 1 year -53.9%
+  usual day: 3.8%, usual 5 days: 8.6%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: -21 of 100. Higher than 0 of 6 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: none
+  funding that longs pay: now -3.5% a year, last 7 days +3.5% a year. Open interest -0% in 7 days. Accounts long to short 2.47
+
+XRP (XRP): 0.7273
+  change: 1 h -1.5%, 24 h -1.9%, 3 d -3.1%, 7 d -10.9%, 30 d -21.5%, 90 d -51.0%, 1 year -61.3%
+  usual day: 3.5%, usual 5 days: 7.9%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: -25 of 100. Higher than 0 of 6 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: Tue 29 Dec -1.1
+  funding that longs pay: now +1.0% a year, last 7 days +1.7% a year. Open interest -12% in 7 days. Accounts long to short 1.84
+
+BNB (BNB): 448.02
+  change: 1 h -1.3%, 24 h -3.5%, 3 d -2.1%, 7 d -4.2%, 30 d -19.8%, 90 d -43.0%, 1 year -48.1%
+  usual day: 3.5%, usual 5 days: 7.8%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: -21 of 100. Higher than 0 of 6 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: none
+  funding that longs pay: now +11.0% a year, last 7 days +9.7% a year. Open interest -5% in 7 days. Accounts long to short 1.90
+
+DOGE (Dogecoin): 0.0437
+  change: 1 h -1.6%, 24 h -5.7%, 3 d -5.5%, 7 d -12.8%, 30 d -24.3%, 90 d -52.9%, 1 year -65.5%
+  usual day: 4.1%, usual 5 days: 9.1%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: -21 of 100. Higher than 0 of 6 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: none
+  funding that longs pay: now -3.2% a year, last 7 days +2.4% a year. Open interest +2% in 7 days. Accounts long to short 2.07
+
+XAU (Gold): 3,580.80
+  change: 1 h -0.0%, 24 h -0.2%, 3 d +0.8%, 7 d -1.8%, 30 d -1.9%, 90 d -13.7%
+  usual day: 1.8%, usual 5 days: 3.6%. In the long run it rose in 53% of 5-day spans
+  verdict of the rules: +0 of 100. Higher than 0 of 5 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: Tue 29 Dec -1.3, Thu 31 Dec +1.9
+  funding that longs pay: now +0.0% a year, last 7 days +1.7% a year. Open interest -4% in 7 days. Accounts long to short 2.40
+
+XAG (Silver): 42.27
+  change: 1 h -0.1%, 24 h -0.5%, 3 d +2.3%, 7 d -1.1%, 30 d -4.7%, 90 d -30.1%
+  usual day: 3.3%, usual 5 days: 6.6%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: +0 of 100. Higher than 0 of 5 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: Thu 31 Dec +2.8
+  funding that longs pay: now +0.0% a year, last 7 days +5.5% a year. Open interest +3% in 7 days. Accounts long to short 2.97
+
+CL (Oil (WTI)): 85.63
+  change: 1 h +3.3%, 24 h +6.0%, 3 d +8.4%, 7 d +5.6%, 30 d -1.8%, 90 d -6.0%
+  usual day: 2.9%, usual 5 days: 5.8%. In the long run it rose in 54% of 5-day spans
+  verdict of the rules: +0 of 100. Higher than 1 of 4 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: Thu 31 Dec +2.3
+  funding that longs pay: now +19.0% a year, last 7 days +0.0% a year. Open interest +7% in 7 days. Accounts long to short 1.50
+
+NAS100 (Nasdaq 100): 26,971.78
+  change: 1 h -0.9%, 24 h -1.1%, 3 d -2.8%, 7 d -3.4%, 30 d -0.8%, 90 d -12.4%
+  usual day: 2.3%, usual 5 days: 4.6%. In the long run it rose in 57% of 5-day spans
+  verdict of the rules: +20 of 100. Higher than 1 of 5 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: none
+  funding that longs pay: now -21.9% a year, last 7 days -11.2% a year. Open interest +5% in 7 days. Accounts long to short 1.43
+
+SPX500 (S&P 500): 7,195.18
+  change: 1 h -0.7%, 24 h -0.8%, 3 d -2.6%, 7 d -2.8%, 30 d -2.5%, 90 d -6.7%
+  usual day: 1.6%, usual 5 days: 3.2%. In the long run it rose in 57% of 5-day spans
+  verdict of the rules: +20 of 100. Higher than 1 of 5 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: none
+  funding that longs pay: now +0.0% a year, last 7 days -3.0% a year. Open interest -21% in 7 days. Accounts long to short 1.13
+
+NVDA (Nvidia): 132.81
+  change: 1 h -1.3%, 24 h -1.8%, 3 d -5.2%, 7 d -5.1%, 30 d -11.6%, 90 d -43.5%
+  usual day: 6.0%, usual 5 days: 12.0%. In the long run it rose in 50% of 5-day spans
+  verdict of the rules: none, too young. Higher than 0 of 2 looks back over 1 to 12 months. Strong days of the last 7, in usual swings: none
+  funding that longs pay: now +0.0% a year, last 7 days +3.1% a year. Open interest -5% in 7 days. Accounts long to short 3.10
+
+== YOUR RECORD (calls of trader.txt that have ended)
+40 ended, 68 open. With a side: 12, right 8 (67%), while your odds promised 53%. Error 0.247 (always 50%: 0.250, less is better). On average the market moved +0.23 usual swings of the span in the direction of the call.
+  BTC: right 1 of 3
+  XAU: right 4 of 4
+  XAG: right 3 of 4
+  NVDA: right 0 of 1
+  newest: 2026-12-25 XRP 50% in 4 d: -7.8%; 2026-12-25 XAU 47% in 6 d: -1.7%; 2026-12-25 XAG 46% in 6 d: -0.9%; 2026-12-25 SOL 50% in 4 d: -2.9%; 2026-12-25 NVDA 50% in 6 d: -3.6%; 2026-12-25 ETH 51% in 4 d: -2.4%; 2026-12-25 DOGE 50% in 4 d: -7.7%; 2026-12-25 CL 50% in 5 d: -4.6%; 2026-12-25 BTC 53% in 4 d: -2.7%; 2026-12-25 BNB 50% in 4 d: -1.7%; 2026-12-24 XRP 50% in 4 d: -6.8%; 2026-12-24 XAU 47% in 6 d: -3.0%; 2026-12-24 XAG 46% in 6 d: -5.0%; 2026-12-24 SOL 50% in 4 d: -3.3%; 2026-12-24 NVDA 50% in 6 d: -3.5%
+
+== HEADLINES of the last 48 hours: 201 read, 71 stories on these markets. How many publishers carry a story | first seen | headline | publishers | address | what the markets did since the first report
+4 | 2026-12-31 09:28Z | UK withdraws embassy staff from Iran as Trump weighs major military strikes | CNBC, Dow Jones, Guardian, OilPrice | https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html | CL +6.2%, BTC -7.5%, XAU +0.4%, SPX500 -1.4%
+3 | 2026-12-31 22:00Z | Trump hikes Canada auto tariffs to 35% | BBC, CNBC, OilPrice | https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html | BTC -4.5%, XAU -0.1%, CL +6.0%, SPX500 -0.9%
+2 | 2026-12-31 23:20Z | Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War | Guardian, New York Times | https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html | BTC -4.9%, XAU -0.2%, CL +6.0%, SPX500 -0.8%
+1 | 2027-01-01 23:17Z | U.S. and Israel Launch Airstrikes Against Iran | Dow Jones | https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews | BTC -0.8%, XAU +0.0%, CL +0.8%, SPX500 -0.3%
+1 | 2027-01-01 23:01Z | South Korea’s landmark crypto bill stuck in limbo over two major sticking points | The Block | https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105 | BTC -0.8%, XAU +0.0%, CL +0.8%, SPX500 -0.3%
+1 | 2027-01-01 17:42Z | Did Iran supply Cuba with drones? What we know about US claims | Al Jazeera | https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss | BTC -4.0%, XAU -0.1%, CL +6.2%, SPX500 -0.8%
+1 | 2027-01-01 20:04Z | How crypto VC changed in 2026 and how liquid funds traded in a bear market | The Block | https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126 | BTC -3.9%, XAU -0.1%, CL +4.4%, SPX500 -0.8%
+1 | 2027-01-01 19:59Z | Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war | Al Jazeera | https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss | BTC -3.7%, XAU -0.1%, CL +4.8%, SPX500 -0.8%
+1 | 2027-01-01 18:04Z | 6 stocks that look attractive because they are beaten down by tax-loss selling | Dow Jones | https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories | SPX500 -0.8%
+1 | 2027-01-01 18:01Z | Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026 | Decrypt | https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026 | BTC -4.1%
+1 | 2027-01-01 18:01Z | New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge | The Block | https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986 | BTC -4.1%, XAU -0.1%, CL +4.8%, SPX500 -0.8%
+1 | 2027-01-01 18:00Z | Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance | OilPrice | https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html | CL +4.8%
+1 | 2027-01-01 17:13Z | Where crypto’s biggest predictions went wrong in 2026 | Cointelegraph | https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -4.0%, XAU -0.1%, CL +6.2%, SPX500 -0.8%
+1 | 2027-01-01 16:14Z | Bitcoin mining difficulty posts first annual decline as AI reshapes the industry | Cointelegraph | https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -3.9%
+1 | 2027-01-01 16:01Z | Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check | Decrypt | https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check | BTC -3.9%
+1 | 2026-12-31 14:01Z | Crypto Crystal Ball 2027: Can Crypto Make a Comeback? | Decrypt | https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback | BTC -7.4%, XAU +0.2%, CL +6.3%, SPX500 -1.6%
+1 | 2027-01-01 13:33Z | US Bitcoin ETFs post first annual net outflows as investors pull $7.3B | Cointelegraph | https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -4.5%, XAU -0.1%, CL +6.1%, SPX500 -0.9%
+1 | 2027-01-01 13:31Z | Here’s what happened in crypto today | Cointelegraph | https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -4.5%, XAU -0.1%, CL +6.1%, SPX500 -0.9%
+1 | 2027-01-01 12:20Z | Bitcoin starts 2027 below $50K as economist warns of familiar risks | Cointelegraph | https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -4.6%
+1 | 2027-01-01 08:05Z | Will the Iran war end in 2027? Why experts see a prolonged standoff | CNBC | https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html | BTC -4.5%, XAU -0.1%, CL +5.9%, SPX500 -0.9%
+1 | 2027-01-01 05:00Z | Australia’s Economy Is Faltering and Fears of Recession Are Growing | New York Times | https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html | BTC -4.0%, XAU -0.1%, CL +6.0%, SPX500 -1.0%
+1 | 2027-01-01 03:00Z | The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground | Dow Jones | https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews | BTC -4.4%, XAU -0.1%, CL +5.9%, SPX500 -0.9%
+1 | 2027-01-01 02:00Z | How the Global Economy Powered Right Through a Historic Oil Shock | Dow Jones | https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main | CL +5.9%
+1 | 2027-01-01 01:55Z | South Korea’s Exports Hit Record in 2026 on Chip Boom | Dow Jones | https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews | NAS100 -1.0%
+1 | 2027-01-01 01:00Z | In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him | Dow Jones | https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8?mod=rss_worldnews | BTC -4.2%, XAU -0.1%, CL +6.1%, SPX500 -0.8%
+1 | 2027-01-01 00:05Z | WSJ Dollar Index Rises 5.50% This Year to 101.20 | Dow Jones | https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main | BTC -4.4%, XAU -0.2%, CL +5.6%, SPX500 -0.8%
+1 | 2027-01-01 00:00Z | Libya’s Oil Revival Faces a Crisis of Confidence | OilPrice | https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html | CL +5.6%
+1 | 2026-12-31 22:32Z | Crypto VC funding fell 40% in 2026, with fewer but larger deals | The Block | https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118 | BTC -4.5%, XAU -0.1%, CL +6.0%, SPX500 -0.9%
+1 | 2026-12-31 22:28Z | This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ | Dow Jones | https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews | BTC -4.5%, XAU -0.1%, CL +6.0%, SPX500 -0.9%
+1 | 2026-12-31 21:26Z | U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note | Dow Jones | https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main | SPX500 -0.9%, BTC -4.2%, XAU +0.1%, CL +6.0%
+1 | 2026-12-31 21:06Z | Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll | New York Times | https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html | CL +6.0%, BTC -4.2%, XAU +0.1%, SPX500 -0.9%
+1 | 2026-12-31 20:19Z | U.S. 10-Year Treasury Yield Ends Year Above 5% | Dow Jones | https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main | BTC -4.4%, XAU -0.1%, CL +5.9%, SPX500 -0.9%
+1 | 2026-12-31 20:09Z | Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran | Dow Jones | https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main | CL +5.9%, SPX500 -0.9%, BTC -4.4%, XAU -0.1%
+1 | 2026-12-31 20:02Z | Copper Jumps After U.S. Imposes New Tariff | Dow Jones | https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main | BTC -4.4%, XAU -0.1%, CL +5.9%, SPX500 -0.9%
+1 | 2026-12-31 19:31Z | Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide | The Block | https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332 | SPX500 -0.7%, BTC -4.0%, XAU -0.1%, CL +5.8%
+1 | 2026-12-31 19:29Z | Our top and bottom 3 stocks this year — and what the laggards need to get back on track | CNBC | https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html | SPX500 -0.7%
+1 | 2026-12-31 19:21Z | Copper prices jump the most since July 2025 after Trump’s 15% tariff | CNBC | https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html | BTC -4.0%, XAU -0.1%, CL +5.8%, SPX500 -0.7%
+1 | 2026-12-31 19:20Z | Gold and Silver Suffer Worst Years on Record | Dow Jones | https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main | XAU -0.1%, XAG -0.4%
+1 | 2026-12-31 19:17Z | Bitcoin Pares Gains From Year-End Quantum Rally | Dow Jones | https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main | BTC -4.0%
+1 | 2026-12-31 19:01Z | CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments | The Block | https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106 | BTC -4.0%, XAU -0.1%, CL +5.8%, SPX500 -0.7%
+1 | 2026-12-31 18:01Z | Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers | Decrypt | https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers | BTC -4.0%, XAU -0.0%, CL +6.2%, SPX500 -0.6%
+1 | 2026-12-31 18:00Z | Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 | Cointelegraph | https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -4.0%, XAU -0.0%, CL +6.2%, SPX500 -0.6%
+1 | 2026-12-31 17:45Z | Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says | CNBC | https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html | CL +5.8%
+1 | 2026-12-31 17:32Z | Bitcoin battles for $50K as US stocks fall in last 2026 trading session | Cointelegraph | https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | BTC -4.0%, SPX500 -0.6%
+1 | 2026-12-31 17:03Z | China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says | CNBC | https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html | BTC -4.0%, XAU -0.1%, CL +5.8%, SPX500 -0.6%
+Did not answer: CoinDesk (HTTPError)
