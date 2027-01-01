@@ -1,13 +1,13 @@
 market-lab-review 1
-at 2026-12-31T18:24:08Z
-summary Borsa Istanbul ended 2026 with a strong last session, up 4.45% for the year at 11,762, while the dollar gained 21% against the lira to about 51.84. The US State Department welcomed the S-400 removal, but lifting sanctions and the F-35 still need US checks and Congress. Other scores stay until new data next week.
+at 2027-01-01T18:20:32Z
+summary New Year's Day was a holiday in Turkiye and most markets, and no new official figure, decision or ruling came out. All scores stay. December inflation comes on 5 January, and the Istanbul municipality trial resumes on 4 January.
 inflation | -10 | 30 | No new inflation figure or rate decision since the last review, so the score stays. The policy rate is still 36% and December inflation comes on 5 January. |
-lira | -28 | -46 | The lira ended the year near 51.84 per dollar, 21% weaker over 2026, in line with the slow, controlled fall already in the score. No new reserve figure, so the score stays. |
-trust | -45 | -30 | Stocks closed the year with a strong last session, but one day is not a change in trust, and there is no news on MSCI, the funds or ratings. Ratings stay BB- and Ba3, so the score stays. |
+lira | -28 | -46 | Markets were closed for the holiday and there is no new reserve figure. The slow, controlled fall of the lira is already in the score, so it stays. |
+trust | -45 | -30 | No news on MSCI, the funds or credit ratings during the holiday. Ratings stay BB- and Ba3, so the score stays. |
 politics | -30 | -35 | No new decision on an early election. The Istanbul municipality trial resumes on 4 January. Nothing new changes the risk picture, so the score stays. |
-economy | -30 | -25 | No new figure on output, exports or deficits could be confirmed today. Growth held for 25 quarters, but trade and current account deficits are wider than a year ago, which is already in the score. |
+economy | -30 | -25 | No new figure on output, exports or deficits was published today. Yearly export figures for 2026 are still to come, so the score stays. |
 eu | -53 | -25 | No new EU decision on "Made in Europe" rules or the customs union, so the score stays. |
 law | -60 | -40 | No change in the rankings on press freedom or rule of law, so the score stays. |
-security | 30 | 21 | The US State Department welcomed the S-400 removal as significant progress. US checks come next, and ending sanctions and F-35 access need separate steps with Congress, so only a small rise. | https://www.turkishminute.com/2026/12/31/us-welcomes-turkeys-decision-to-give-up-s-400s-seeks-details/
+security | 30 | 21 | No new step on US sanctions or the F-35 since the US welcomed the S-400 removal. Risk of new US strikes on Iran remains, so the score stays. |
 fact | rate | 36
 fact | inflation | 30.08
